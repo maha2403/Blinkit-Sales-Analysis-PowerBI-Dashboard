@@ -23,7 +23,7 @@ This project presents an interactive Power BI dashboard built to analyze Blinkit
 
 ## Dashboard Preview
 
-(Screenshot will be added here later.)
+![Blinkit Dashboard](blinkit%20dashboard.png)
 
 ## Author
 Mahalakshmi
